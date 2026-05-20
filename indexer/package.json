@@ -16,7 +16,7 @@
     "viem": "^2.23"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^25.7.0",
     "typescript": "^5.7"
   },
   "description": "Ponder-based indexer for Prova Network smart contracts on Base."
